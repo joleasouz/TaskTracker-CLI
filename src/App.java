@@ -24,6 +24,7 @@ public class App {
                 switch (opcao) {
                     case "1":
                         criarTarefa();
+                        System.out.println("Tarefa criada !");
                         break;
                     case "2":
                         editarTarefa();
@@ -50,7 +51,29 @@ public class App {
     }
 
 public static void criarTarefa(){
-    System.out.println("tarefa criada ó");
+    System.out.println("Titulo: ");
+    String descricao = scanner.nextLine();
+
+    System.out.println("Progresso: \n"+
+            "= 1 - Feito\n"+
+            "= 2 - Em Progresso\n"+
+            "= 3 - A Fazer\n");
+    String status = scanner.nextLine();
+
+        switch(status){
+            case "1":
+                status = "Feito";
+                break; 
+            case "2":
+                status = "Em Progresso";
+                break;
+            case "3":
+                status = "A Fazer";
+                break;
+        };
+
+    Tarefas tarefa = new Tarefas(descricao, status); 
+    listTarefa.add(tarefa);
 };
 
 public static void editarTarefa(){
