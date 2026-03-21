@@ -14,4 +14,16 @@ public class Tarefas {
         this.status = status;
     };
 
+    public String getDescricao(){
+        return descricao;
+    };
+
+    public String getStatus(){
+        return status;
+    };
+
+    public String toString() {
+    return "Usuário: " + this.descricao + " | Status: "+ this.status;  
+    }
+
 };

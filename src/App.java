@@ -7,7 +7,7 @@ public class App {
 
     public static void main(String[] args) throws Exception {
         boolean rodando = true;
-        
+
         while(rodando == true){
             System.out.println("Bem-Vindos a este programa de lista de afazeres !\n");
             System.out.println(" ──────── MENU ───────── ");
@@ -24,6 +24,7 @@ public class App {
                 switch (opcao) {
                     case "1":
                         criarTarefa();
+                        Gerenciamento.salvar(listTarefa);
                         System.out.println("Tarefa criada !");
                         break;
                     case "2":
